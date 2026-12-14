@@ -108,7 +108,17 @@ BSC_RPC_URL=https://your-rpc.example.com npx tsx src/check.ts <address>
 
 Never commit a real RPC URL that contains an API key.
 
-`npm run source` was tested without a key (it prints `ETHERSCAN_API_KEY is not set: skipping the verified-source check.`) and with an invalid key (`Etherscan error: NOTOK: Invalid API Key (#err2)`). It has not been run with a real key.
+`npm run source -- 0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d` with a free key (USDC, 2026-12-14):
+
+```text
+address:        0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d
+ContractName:   BEP20UpgradeableProxy
+verified:       yes
+Proxy:          1
+Implementation: 0xba5fe23f8a3a24bed3236f05f2fcf35fd0bf0b5c
+```
+
+Without a key it prints `ETHERSCAN_API_KEY is not set: skipping the verified-source check.` and exits cleanly.
 
 ## Limits
 
