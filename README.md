@@ -4,7 +4,7 @@ Read-only TypeScript scripts with [viem](https://viem.sh) that report what a BEP
 
 Read only. It never signs or sends a transaction and needs no keys, no wallet and no BNB. It only uses `eth_call`, `eth_getCode` and `eth_getStorageAt`.
 
-Step-by-step tutorial: Renounced does not mean powerless: reading a BEP20 token's owner functions with viem. dev.to article (link added after publishing)
+Step-by-step tutorial: [Renounced does not mean powerless: reading a BEP20 token's owner functions with viem](https://dev.to/sankettt/renounced-does-not-mean-powerless-reading-a-bep20-tokens-owner-functions-with-viem-g22) (dev.to)
 
 It finds **capabilities, not intent**. A token with `mint` can be perfectly fine (CAKE's owner is a contract). Nothing here is a buy or sell signal.
 
